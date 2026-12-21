@@ -1,4 +1,4 @@
-# CivicTrace
+# ThreatSynthesis
 
 '### AI-Assisted Public Safety & Fraud Intelligence Workbench
 
@@ -23,7 +23,7 @@ An integrated platform for analysing suspicious communications, screening curren
 
 Digital fraud is rarely confined to a single interaction. A suspicious message, an unfamiliar account, a questionable financial document, and a recurring contact number may each appear insignificant when examined independently. Their relationship can become much more meaningful when examined together.
 
-CivicTrace explores this problem through a modular intelligence architecture.
+ThreatSynthesis explores this problem through a modular intelligence architecture.
 
 It combines language-model-assisted analysis, computer vision, graph-based relationship mapping, and geographic visualisation within one application. Each analytical workflow can operate independently while contributing relevant information to a shared intelligence layer.
 
@@ -32,13 +32,13 @@ The platform is designed to support two complementary activities:
 - **Initial risk assessment:** Help users examine potentially fraudulent communications and suspicious currency images.
 - **Investigation support:** Organise extracted entities, explore relationships between indicators, and review patterns across collected reports.
 
-CivicTrace is a hackathon-developed prototype and decision-support project, not an official government or law-enforcement system.
+ThreatSynthesis is a hackathon-developed prototype and decision-support project, not an official government or law-enforcement system.
 
-![CivicTrace Project Preview](https://github.com/user-attachments/assets/4c3b00ce-5934-43c4-b987-fbb6509f3711)
+![ThreatSynthesis Project Preview](https://github.com/user-attachments/assets/4c3b00ce-5934-43c4-b987-fbb6509f3711)
 
 ## System Design
 
-CivicTrace follows a service-oriented architecture in which the interface, API layer, analytical workflows, and shared intelligence services have separate responsibilities.
+ThreatSynthesis follows a service-oriented architecture in which the interface, API layer, analytical workflows, and shared intelligence services have separate responsibilities.
 
 Instead of forcing every request through one model, the system selects an appropriate processing path based on the type of input.
 
@@ -204,7 +204,7 @@ Its purpose is to make relationships between otherwise disconnected indicators e
 - Module availability and health indicators
 - Aggregated intelligence statistics
 
-For example, a telephone number identified in a suspicious communication may also appear in a separately submitted network investigation. CivicTrace can surface that overlap for further examination.
+For example, a telephone number identified in a suspicious communication may also appear in a separately submitted network investigation. ThreatSynthesis can surface that overlap for further examination.
 
 A correlation is an investigative lead, not proof that the reports are connected or that a particular person has committed a crime.
 
@@ -229,7 +229,7 @@ A correlation is an investigative lead, not proof that the reports are connected
 
 ## Project Organisation
 
-The current Python package retains the `sentinel` import path used by the application. CivicTrace is the updated project branding; the internal package name has not been changed.
+The current Python package retains the `sentinel` import path used by the application. ThreatSynthesis is the updated project branding; the internal package name has not been changed.
 
 ```text
 repository/
@@ -418,7 +418,7 @@ No independently validated production accuracy or false-positive benchmark is cl
 
 ## Responsible Use & Current Limitations
 
-CivicTrace is an experimental decision-support platform. Its results require human interpretation and verification.
+ThreatSynthesis is an experimental decision-support platform. Its results require human interpretation and verification.
 
 - **Scam classification:** Language-model outputs and risk scores are probabilistic. Legitimate communications may be flagged, and fraudulent messages may be missed.
 - **Currency screening:** Image-based feature inspection cannot establish authenticity with the certainty of an authorised verification process.
@@ -432,7 +432,7 @@ CivicTrace is an experimental decision-support platform. Its results require hum
 
 Users should avoid entering sensitive real-world personal, financial, or investigative information into an untrusted demonstration environment. Storage, retention, and deletion behaviour depend on the application's configuration and deployment environment.
 
-CivicTrace does not replace official reporting channels, professional forensic examination, or decisions made by authorised investigators.
+ThreatSynthesis does not replace official reporting channels, professional forensic examination, or decisions made by authorised investigators.
 
 ---
 
@@ -482,7 +482,7 @@ This project is distributed under the MIT License. See the [LICENSE](LICENSE) fi
 
 <div align="center">
 
-### CivicTrace
+### ThreatSynthesis
 
 **Connecting signals. Exploring relationships. Supporting safer decisions.**
 
