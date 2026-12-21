@@ -34,7 +34,6 @@ The platform is designed to support two complementary activities:
 
 ThreatSynthesis is a hackathon-developed prototype and decision-support project, not an official government or law-enforcement system.
 
-![ThreatSynthesis Project Preview](https://github.com/user-attachments/assets/4c3b00ce-5934-43c4-b987-fbb6509f3711)
 
 ## System Design
 
